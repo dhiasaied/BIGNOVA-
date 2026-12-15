@@ -9,29 +9,6 @@
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Project Objectives](#project-objectives)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [UI/UX Design](#uiux-design)
-- [Project Architecture](#project-architecture)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
-- [Configuration](#configuration)
-- [Screenshots & Preview](#screenshots--preview)
-- [Video Presentation](#video-presentation)
-- [Performance & Optimization](#performance--optimization)
-- [Responsive Design](#responsive-design)
-- [Security](#security)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
-- [License](#license)
-
----
-
 ## Overview
 
 BIGNOVA is a single-page, immersive web experience that tells the story of a street wrap in three
@@ -260,19 +237,11 @@ http://localhost:5173/?quality=high
 
 ## Screenshots & Preview
 
-Screenshots are not yet included in the repository. To add them, place image files in a folder such as
-`docs/screenshots/` and reference them here:
-
-```markdown
-![Scene 1 — Things are about to get juicy](docs/screenshots/scene-1.png)
-```
-
-To preview the project locally, run `npm run dev` and scroll through the three scenes.
+Screenshots have not been added to this repository yet. To preview the project, run it locally as described in [Getting Started](#getting-started).
 
 ## Video Presentation
 
-A video presentation is not yet included in the repository. Once recorded, it can be linked here or
-attached to a GitHub release.
+No video presentation is currently available for this project.
 
 ## Performance & Optimization
 
@@ -326,11 +295,12 @@ attached to a GitHub release.
 
 ## Author
 
-**Dhia Saied**
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
 
 - GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-No license has been specified for this project yet. All rights are reserved by the author unless a
-license file is added to the repository.
+© Dhia Eddine Saied — All Rights Reserved.
